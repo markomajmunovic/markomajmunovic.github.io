@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<!--
+  Dizajn: "vCard" predložak autora codewithsadee (MIT licenca, vidi fajl LICENSE).
+  Sadržaj i prilagodba: Marko M.
+-->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marko M. | IT Support &amp; Websites</title>
+
+  <!-- ikonica na kartici preglednika -->
+  <link rel="icon" href="./assets/images/avatar.svg" type="image/svg+xml">
+
+  <!-- CSS: prvo originalni dizajn, pa naše izmjene (drugi fajl "pobjeđuje" ako se nešto preklapa) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/moj-stil.css">
+  <link rel="stylesheet" href="./assets/css/tema-svetla.css">
+
+  <!-- font Poppins sa Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main>
+
+    <!-- ===================== LIJEVA KARTICA (SIDEBAR) ===================== -->
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <!-- slika profila -->
+        <figure class="avatar-box">
+          <img src="./assets/images/marko.jpg" alt="Marko M." width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Marko M.">Marko M.</h1>
+          <p class="title">IT Support Specialist</p>
+          <!-- prebacivanje jezika: vodi na srpsku verziju stranice -->
+          <a class="jezik-link" href="./sr.html">Srpski</a>
+        </div>
+
+        <!-- dugme koje na mobitelu otvara kontakte (radi preko script.js) -->
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <!-- poslovni email -->
+              <a href="mailto:marko.majmunovic.work@gmail.com" class="contact-link">marko.majmunovic.work@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/marko-m-054777389/" class="contact-link">My profile</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Sarajevo, Bosnia and Herzegovina</address>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="language-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Languages</p>
+              <p class="contact-link">Serbian, English</p>
+            </div>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+    <!-- ===================== GLAVNI DIO ===================== -->
+    <div class="main-content">
+
+      <!-- MENI: data-nav-link mora biti isti kao data-page stranice koju otvara -->
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link="o-meni">About</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link="iskustvo">Resume</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link="projekti">Projects</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link="kontakt">Contact</button>
+          </li>
+        </ul>
+      </nav>
+
+
+      <!-- ========== STRANICA: O MENI ========== -->
+      <article class="about active" data-page="o-meni">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I work in IT support and have more than three years of customer and technical support
+            experience in English for UK and international companies. I have resolved more than 750
+            customer complaints and was among the first to be promoted to an advanced support team.
+          </p>
+          <p>
+            I hold a degree in English Language and Literature and use AI tools in my work every day.
+            Now I am combining these skills to build simple, fast websites for small businesses.
+          </p>
+        </section>
+
+        <!-- usluge: svaka kartica = jedan <li> -->
+        <section class="service">
+          <h3 class="h3 service-title">What I offer</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="website icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Websites</h4>
+                <p class="service-item-text">Simple, fast websites for small businesses, tradespeople, cafés and restaurants.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="language icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Bilingual websites</h4>
+                <p class="service-item-text">Content in Serbian and English, for tourists and foreign clients.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="support icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">IT support</h4>
+                <p class="service-item-text">Microsoft 365, user accounts and remote user support.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Google profile icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Google Business Profile</h4>
+                <p class="service-item-text">Setting up your profile so customers can find you on Google Search and Maps.</p>
+              </div>
+            </li>
+
+          </ul>
+        </section>
+
+      </article>
+
+
+      <!-- ========== STRANICA: ISKUSTVO ========== -->
+      <article class="resume" data-page="iskustvo">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <!-- ISKUSTVO: svaki posao = jedan <li class="timeline-item"> -->
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">IT Support Specialist, TP (Teleperformance)</h4>
+              <span>May 2026 — present</span>
+              <div class="timeline-text">
+                <p>Level 1 technical support for an international client, in English.</p>
+                <ul>
+                  <li>User accounts and access management (Active Directory, One Identity Manager)</li>
+                  <li>Microsoft 365 and Azure Virtual Desktop (AVD)</li>
+                  <li>Remote support (TeamViewer, Microsoft Teams)</li>
+                  <li>Resolving tickets and escalating to L2/L3 teams</li>
+                  <li>Handling documentation in German and other languages with translation tools</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Customer Service Specialist, The DDC Group</h4>
+              <span>September 2023 — March 2026</span>
+              <div class="timeline-text">
+                <p><strong>UK electricity and gas supplier</strong> (about 2 years)</p>
+                <ul>
+                  <li>Promoted to an advanced support team in less than a year</li>
+                  <li>Resolved more than 750 customer complaints</li>
+                  <li>Bills, tariffs and contracts in a complex CRM platform for the energy sector</li>
+                  <li>Meters, solar panels, EV chargers and Ofgem regulations</li>
+                  <li>Daily use of AI tools (Gemini, AI assistant in the CRM)</li>
+                </ul>
+                <p><strong>UK internet and phone provider</strong> (about 9 months)</p>
+                <ul>
+                  <li>Technical support: routers, parental controls, online security</li>
+                  <li>Contract renewals, cross-selling, complaints and debt collection</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Seasonal work in tourism</h4>
+              <span>2018 and 2022</span>
+              <p class="timeline-text">Receptionist, waiter and bar manager in Estes Park (Colorado, USA) and Makarska (Croatia).</p>
+            </li>
+
+          </ol>
+        </section>
+
+        <!-- OBRAZOVANJE -->
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">University of East Sarajevo</h4>
+              <span>2025</span>
+              <p class="timeline-text">BA in English Language and Literature.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">"28. juni" Secondary School, East Sarajevo</h4>
+              <p class="timeline-text">Economics technician.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- CERTIFIKATI -->
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="ribbon-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Certificates</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Google AI – Professional Certificate</h4>
+              <span>April 2026 · 7 courses</span>
+              <p class="timeline-text"><a class="cert-link" href="https://coursera.org/verify/professional-cert/JJEUTYNV0E8N">Verify certificate</a></p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Google AI Essentials</h4>
+              <span>April 2026 · 5 courses</span>
+              <p class="timeline-text"><a class="cert-link" href="https://coursera.org/verify/specialization/L45GYTPISPPT">Verify certificate</a></p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Google Workspace with Gemini</h4>
+              <span>April 2026 · 8 courses</span>
+              <p class="timeline-text"><a class="cert-link" href="https://coursera.org/verify/specialization/E9XW9T34DPZH">Verify certificate</a></p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Google: Technical Support Fundamentals</h4>
+              <span>April 2026</span>
+              <p class="timeline-text"><a class="cert-link" href="https://coursera.org/verify/MXYXJCXG1G4Z">Verify certificate</a></p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Google: System Administration and IT Infrastructure Services</h4>
+              <span>April 2026</span>
+              <p class="timeline-text"><a class="cert-link" href="https://coursera.org/verify/1AV8JUNBQKHT">Verify certificate</a></p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Google: Foundations of Cybersecurity</h4>
+              <span>April 2026</span>
+              <p class="timeline-text"><a class="cert-link" href="https://coursera.org/verify/QJCJY7Z6DO6F">Verify certificate</a></p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Anthropic Academy: Claude 101</h4>
+              <p class="timeline-text"><a class="cert-link" href="https://academy.claude.com/verify/89832aa2d586a4856c9cc0d8b2ab8c3b">Verify certificate</a></p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Anthropic Academy: Introduction to Claude Cowork</h4>
+              <p class="timeline-text"><a class="cert-link" href="https://academy.claude.com/verify/966665e00afadeccf3bab2daf4db8fed">Verify certificate</a></p>
+            </li>
+          </ol>
+        </section>
+
+      </article>
+
+
+      <!-- ========== STRANICA: PROJEKTI ========== -->
+      <article class="portfolio" data-page="projekti">
+
+        <header>
+          <h2 class="h2 article-title">Projects</h2>
+        </header>
+
+        <section class="content-card">
+          <p class="uskoro">
+            Coming soon: the first websites I am building for local businesses and associations.
+            This website is my first project.
+          </p>
+        </section>
+
+      </article>
+
+
+      <!-- ========== STRANICA: KONTAKT ========== -->
+      <article class="contact" data-page="kontakt">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="about-text">
+          <p>Need a website or have a question? Get in touch, I reply within 24 hours.</p>
+
+          <div class="kontakt-dugmad">
+            <a class="form-btn" href="https://www.linkedin.com/in/marko-m-054777389/">
+              <ion-icon name="logo-linkedin"></ion-icon>
+              <span>LinkedIn</span>
+            </a>
+
+            <a class="form-btn" href="mailto:marko.majmunovic.work@gmail.com">
+              <ion-icon name="mail-outline"></ion-icon>
+              <span>Send an email</span>
+            </a>
+          </div>
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+  <!-- JavaScript: meni i kontakti -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- ikonice (Ionicons) -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

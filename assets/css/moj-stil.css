@@ -1,0 +1,104 @@
+/*
+  MOJ STIL – moje dodatne izmjene.
+  style.css je originalni dizajn iz predloška (ne diramo ga),
+  a ovdje dodajemo samo ono što je naše.
+*/
+
+/* linkovi "provjeri" kod certifikata */
+.cert-link {
+  color: var(--orange-yellow-crayola);
+  font-size: var(--fs-7);
+}
+
+.cert-link:hover {
+  text-decoration: underline;
+}
+
+/* kartica "Projekti uskoro" */
+.uskoro {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  line-height: 1.6;
+}
+
+/* dugmad na stranici Kontakt */
+.kontakt-dugmad {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.kontakt-dugmad .form-btn {
+  width: auto;
+  padding: 13px 25px;
+  text-decoration: none;
+}
+
+/* timeline tekst kao lista s tačkicama */
+.timeline-text ul {
+  list-style: disc;
+  padding-left: 18px;
+}
+
+.timeline-text li {
+  list-style: disc;
+  margin-bottom: 4px;
+}
+
+/* predložak piše Svaku Riječ Velikim Slovom (engleski stil);
+   u srpskom to ne radimo, pa to isključujemo */
+.h2, .h3, .h4, .h5,
+.navbar-link,
+.service-item-title {
+  text-transform: none;
+}
+
+/* mali razmak prije podnaslova unutar jednog posla */
+.timeline-text ul + p {
+  margin-top: 10px;
+}
+
+/* fotografija u levoj kartici: zaobljeni uglovi kao i kutija oko nje */
+.avatar-box img {
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* dugi email da se prelomi u novi red umesto da se skrati sa "..." */
+.contact-info .contact-link {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* izbor jezika gore desno */
+.jezik-izbor {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background: var(--eerie-black-2);
+  border: 1px solid var(--jet);
+  border-radius: 20px;
+  box-shadow: var(--shadow-2);
+  font-size: var(--fs-7);
+  color: var(--light-gray);
+}
+.jezik-izbor a { color: var(--light-gray-70); }
+.jezik-izbor a:hover { color: var(--orange-yellow-crayola); }
+.jezik-izbor .aktivan { color: var(--orange-yellow-crayola); font-weight: var(--fw-500); }
+.jezik-izbor .crta { opacity: 0.4; }
+
+/* na telefonu i tabletu: ne smije prekriti dugme "Show contacts",
+   pa ide iznad kartice i odskroluje se zajedno sa stranicom */
+@media (max-width: 1249px) {
+  .jezik-izbor { position: absolute; top: 12px; }
+}
+
+@media (max-width: 579px) {
+  main { padding-top: 45px; }
+}
